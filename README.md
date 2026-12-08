@@ -10,7 +10,7 @@
 
 | Item | Detail |
 |---|---|
-| Prices | Agmarknet daily mandi prices, 2021-2025, all states ([Kaggle dataset](PASTE_KAGGLE_LINK_HERE)) |
+| Prices | Agmarknet daily mandi prices, 2021-2025, all states ([Kaggle dataset link](https://www.kaggle.com/datasets/khandelwalmanas/daily-commodity-prices-india)) |
 | Crops | Paddy (Common), Wheat, Maize, Mustard |
 | MSP | Cabinet announcements via PIB: [Kharif 2025-26](https://pib.gov.in/PressReleasePage.aspx?PRID=2131983) (Paddy, Maize), [Rabi 2025-26](https://pib.gov.in/PressReleasePage.aspx?PRID=2065309) (Wheat, Mustard); earlier seasons from each year's PIB announcement |
 | Used | 1,942,867 FAQ-grade price records after cleaning |
